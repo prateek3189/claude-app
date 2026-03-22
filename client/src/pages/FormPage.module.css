@@ -1,0 +1,41 @@
+.page {
+  max-width: 860px;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--wiki-text-muted);
+  margin-bottom: 12px;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.sep {
+  color: var(--wiki-text-muted);
+}
+
+.title {
+  font-size: 24px;
+  font-weight: normal;
+  border-bottom: 2px solid var(--wiki-border);
+  padding-bottom: 6px;
+  margin-bottom: 20px;
+}
+
+.error {
+  background: var(--wiki-error-bg);
+  border: 1px solid var(--wiki-error-border);
+  padding: 10px 14px;
+  color: var(--wiki-red);
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 14px;
+  margin-bottom: 16px;
+  border-radius: 2px;
+}
+
+.status {
+  color: var(--wiki-text-muted);
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}

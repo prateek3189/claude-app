@@ -1,0 +1,78 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --wiki-bg: #ffffff;
+  --wiki-surface: #f8f9fa;
+  --wiki-border: #a2a9b1;
+  --wiki-border-light: #eaecf0;
+  --wiki-text: #202122;
+  --wiki-text-muted: #54595d;
+  --wiki-link: #3366cc;
+  --wiki-link-hover: #447ff5;
+  --wiki-link-visited: #795cb2;
+  --wiki-header-bg: #ffffff;
+  --wiki-accent: #3366cc;
+  --wiki-red: #dd3333;
+  --wiki-green: #14866d;
+  --wiki-error-bg: #fef2f2;
+  --wiki-error-border: #fca5a5;
+  --wiki-delete-hover-bg: #fef2f2;
+  --wiki-delete-border: #f5c6c6;
+  --sidebar-width: 260px;
+  font-family: -apple-system, BlinkMacSystemFont, "Linux Libertine", Georgia, Times, serif;
+  font-size: 16px;
+  color: var(--wiki-text);
+  background: var(--wiki-bg);
+}
+
+[data-theme="dark"] {
+  --wiki-bg: #1a1b1e;
+  --wiki-surface: #25262b;
+  --wiki-border: #373a40;
+  --wiki-border-light: #2c2e33;
+  --wiki-text: #c1c2c5;
+  --wiki-text-muted: #868e96;
+  --wiki-link: #6ba3f5;
+  --wiki-link-hover: #91bcff;
+  --wiki-link-visited: #b89aff;
+  --wiki-header-bg: #1a1b1e;
+  --wiki-accent: #5a8fe8;
+  --wiki-red: #ff6b6b;
+  --wiki-green: #2ecc97;
+  --wiki-error-bg: #2d1b1b;
+  --wiki-error-border: #7a3030;
+  --wiki-delete-hover-bg: #2d1b1b;
+  --wiki-delete-border: #7a3030;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--wiki-bg);
+}
+
+a {
+  color: var(--wiki-link);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: var(--wiki-link-hover);
+}
+
+a:visited {
+  color: var(--wiki-link-visited);
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+input, textarea {
+  font-family: inherit;
+}

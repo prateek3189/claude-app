@@ -1,0 +1,216 @@
+.article {
+  max-width: 860px;
+}
+
+.status {
+  color: var(--wiki-text-muted);
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.notFound {
+  padding: 20px 0;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.notFound h1 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.notFound p {
+  margin-bottom: 12px;
+  color: var(--wiki-text-muted);
+}
+
+.titleBar {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  border-bottom: 2px solid var(--wiki-border);
+  padding-bottom: 4px;
+  margin-bottom: 8px;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: normal;
+  line-height: 1.2;
+}
+
+.actions {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+  align-items: center;
+  padding-top: 6px;
+}
+
+.actionBtn {
+  padding: 4px 12px;
+  font-size: 13px;
+  border: 1px solid var(--wiki-border);
+  background: var(--wiki-surface);
+  color: var(--wiki-link);
+  border-radius: 2px;
+  text-decoration: none;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.actionBtn:hover {
+  background: var(--wiki-border-light);
+  text-decoration: none;
+}
+
+.deleteBtn {
+  color: var(--wiki-red);
+  border-color: var(--wiki-delete-border);
+}
+
+.deleteBtn:hover {
+  background: var(--wiki-delete-hover-bg);
+  border-color: var(--wiki-red);
+}
+
+.meta {
+  display: flex;
+  gap: 16px;
+  font-size: 12px;
+  color: var(--wiki-text-muted);
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  margin-bottom: 12px;
+}
+
+.categories {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 16px;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 13px;
+}
+
+.catLabel {
+  color: var(--wiki-text-muted);
+  font-weight: 500;
+}
+
+.category {
+  background: var(--wiki-border-light);
+  border: 1px solid var(--wiki-border);
+  padding: 2px 8px;
+  font-size: 12px;
+  color: var(--wiki-link);
+  border-radius: 2px;
+  text-decoration: none;
+}
+
+.category:hover {
+  background: var(--wiki-link);
+  color: white;
+  text-decoration: none;
+}
+
+.toc {
+  float: right;
+  clear: right;
+  margin: 0 0 16px 24px;
+  border: 1px solid var(--wiki-border-light);
+  background: var(--wiki-surface);
+  padding: 12px 16px;
+  min-width: 180px;
+  max-width: 280px;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.tocTitle {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  text-align: center;
+  color: var(--wiki-text);
+}
+
+.tocList {
+  padding-left: 20px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.tocSub {
+  margin-left: 16px;
+}
+
+.tocList a {
+  color: var(--wiki-link);
+}
+
+.summary {
+  font-size: 16px;
+  line-height: 1.8;
+  font-style: italic;
+  border-left: 4px solid var(--wiki-border);
+  padding-left: 16px;
+  margin: 16px 0;
+  color: var(--wiki-text);
+}
+
+.content {
+  line-height: 1.8;
+}
+
+.h2 {
+  font-size: 22px;
+  font-weight: normal;
+  border-bottom: 1px solid var(--wiki-border-light);
+  padding-bottom: 4px;
+  margin: 24px 0 12px;
+}
+
+.h3 {
+  font-size: 17px;
+  font-weight: bold;
+  margin: 18px 0 8px;
+}
+
+.p {
+  margin-bottom: 12px;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.p code {
+  background: var(--wiki-surface);
+  border: 1px solid var(--wiki-border-light);
+  padding: 1px 4px;
+  font-size: 13px;
+  border-radius: 2px;
+}
+
+.ul {
+  padding-left: 28px;
+  margin-bottom: 12px;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.ul li {
+  margin-bottom: 4px;
+}
+
+.ul li strong {
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .toc {
+    float: none;
+    margin: 0 0 16px 0;
+    max-width: none;
+  }
+
+  .titleBar {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,150 @@
+.home {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* ── Welcome banner ── */
+.welcomeBanner {
+  border: 1px solid var(--wiki-border-light);
+  padding: 40px 24px;
+  text-align: center;
+  background: var(--wiki-bg);
+}
+
+.welcomeTitle {
+  font-size: 28px;
+  font-weight: normal;
+  color: var(--wiki-text);
+  margin-bottom: 8px;
+  font-family: "Linux Libertine", Georgia, Times, serif;
+}
+
+.welcomeSubtitle {
+  font-style: italic;
+  font-size: 16px;
+  color: var(--wiki-text);
+  margin-bottom: 8px;
+}
+
+.welcomeCount {
+  font-size: 14px;
+  color: var(--wiki-text);
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.error {
+  color: var(--wiki-red);
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 14px;
+}
+
+/* ── Featured Articles ── */
+.sectionTitle {
+  font-size: 18px;
+  font-weight: normal;
+  border-bottom: 1px solid var(--wiki-border);
+  padding-bottom: 6px;
+  margin-bottom: 14px;
+  color: var(--wiki-text);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+@media (max-width: 860px) {
+  .grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 540px) {
+  .grid { grid-template-columns: 1fr; }
+}
+
+/* ── Card ── */
+.card {
+  border: 1px solid var(--wiki-border-light);
+  padding: 16px 18px;
+  background: var(--wiki-bg);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.card:hover {
+  border-color: var(--wiki-border);
+}
+
+.cardTitle {
+  font-size: 16px;
+  font-weight: normal;
+}
+
+.cardTitle a {
+  color: var(--wiki-link);
+  font-family: "Linux Libertine", Georgia, Times, serif;
+  font-size: 17px;
+}
+
+.cardDate {
+  font-size: 12px;
+  color: var(--wiki-text-muted);
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.cardTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 4px;
+}
+
+.tag {
+  display: inline-block;
+  padding: 2px 8px;
+  background: var(--wiki-surface);
+  border: 1px solid var(--wiki-border-light);
+  border-radius: 12px;
+  font-size: 11px;
+  color: var(--wiki-text-muted);
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  text-decoration: none;
+}
+
+.tag:hover {
+  background: var(--wiki-border-light);
+  color: var(--wiki-text);
+  text-decoration: none;
+}
+
+/* ── Did you know ── */
+.didYouKnow {
+  padding: 14px 18px;
+  background: var(--wiki-bg);
+  border: 1px solid var(--wiki-border-light);
+  border-left: 4px solid var(--wiki-border);
+}
+
+.dykTitle {
+  font-size: 15px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: var(--wiki-text);
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.dykList {
+  padding-left: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.dykList li {
+  font-size: 14px;
+  color: var(--wiki-text);
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.5;
+}

@@ -1,0 +1,140 @@
+.header {
+  background: var(--wiki-bg);
+  border-bottom: 1px solid var(--wiki-border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.logoIcon {
+  width: 46px;
+  height: 46px;
+  background: var(--wiki-accent);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: bold;
+  font-family: Georgia, serif;
+  flex-shrink: 0;
+}
+
+.logoMeta {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.logoTitle {
+  font-size: 18px;
+  font-weight: bold;
+  color: var(--wiki-text);
+  font-family: "Linux Libertine", Georgia, Times, serif;
+}
+
+.logoSub {
+  font-size: 11px;
+  color: var(--wiki-text-muted);
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.logo:hover .logoTitle {
+  color: var(--wiki-link);
+  text-decoration: none;
+}
+
+.searchForm {
+  flex: 1;
+  display: flex;
+  max-width: 480px;
+}
+
+.searchInput {
+  flex: 1;
+  padding: 7px 12px;
+  border: 1px solid var(--wiki-border);
+  border-right: none;
+  border-radius: 2px 0 0 2px;
+  font-size: 14px;
+  outline: none;
+  background: var(--wiki-bg);
+  color: var(--wiki-text);
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.searchInput:focus {
+  border-color: var(--wiki-accent);
+}
+
+.searchBtn {
+  padding: 7px 18px;
+  background: var(--wiki-surface);
+  border: 1px solid var(--wiki-border);
+  border-radius: 0 2px 2px 0;
+  font-size: 14px;
+  color: var(--wiki-text);
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  white-space: nowrap;
+}
+
+.searchBtn:hover {
+  background: var(--wiki-border-light);
+}
+
+.randomBtn {
+  background: none;
+  border: none;
+  color: var(--wiki-link);
+  font-size: 14px;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  padding: 0;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.randomBtn:hover {
+  text-decoration: underline;
+  color: var(--wiki-link-hover);
+}
+
+.themeBtn {
+  background: none;
+  border: 1px solid var(--wiki-border);
+  color: var(--wiki-text-muted);
+  font-size: 16px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.themeBtn:hover {
+  background: var(--wiki-surface);
+  color: var(--wiki-text);
+}
+
+@media (max-width: 640px) {
+  .logoSub { display: none; }
+  .randomBtn { display: none; }
+  .searchForm { max-width: none; }
+}

@@ -1,0 +1,68 @@
+.sidebar {
+  width: 200px;
+  flex-shrink: 0;
+  padding-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.section {
+  margin-bottom: 16px;
+}
+
+.sectionTitle {
+  font-size: 13px;
+  font-weight: normal;
+  color: var(--wiki-text-muted);
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  padding: 0 0 4px 0;
+  border-bottom: 1px solid var(--wiki-border-light);
+  margin-bottom: 4px;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.navList {
+  list-style: none;
+  padding: 0;
+}
+
+.navList li {
+  padding: 0;
+}
+
+.navLink {
+  display: block;
+  padding: 3px 0;
+  font-size: 14px;
+  color: var(--wiki-link);
+  text-decoration: none;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.5;
+}
+
+.navLink:hover {
+  text-decoration: underline;
+  background: none;
+}
+
+.navLink.active {
+  font-weight: bold;
+  color: var(--wiki-text);
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .section {
+    min-width: 130px;
+    flex: 1;
+    margin-bottom: 0;
+  }
+}

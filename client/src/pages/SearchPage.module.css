@@ -1,0 +1,126 @@
+.page {
+  max-width: 860px;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: normal;
+  border-bottom: 2px solid var(--wiki-border);
+  padding-bottom: 6px;
+  margin-bottom: 16px;
+}
+
+.searchForm {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.input {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid var(--wiki-border);
+  font-size: 15px;
+  border-radius: 2px;
+  outline: none;
+  background: var(--wiki-bg);
+  color: var(--wiki-text);
+}
+
+.input:focus {
+  border-color: var(--wiki-accent);
+}
+
+.searchBtn {
+  padding: 8px 20px;
+  background: var(--wiki-accent);
+  color: white;
+  border: none;
+  border-radius: 2px;
+  font-size: 14px;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.searchBtn:hover {
+  background: var(--wiki-link-hover);
+}
+
+.status {
+  color: var(--wiki-text-muted);
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  margin-bottom: 12px;
+}
+
+.resultCount {
+  font-size: 13px;
+  color: var(--wiki-text-muted);
+  margin-bottom: 16px;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.results {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.result {
+  padding: 16px 0;
+  border-bottom: 1px solid var(--wiki-border-light);
+}
+
+.resultTitle {
+  font-size: 18px;
+  font-weight: normal;
+  margin-bottom: 6px;
+}
+
+.resultSummary {
+  font-size: 14px;
+  color: var(--wiki-text);
+  line-height: 1.6;
+  margin-bottom: 10px;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.resultMeta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.category {
+  background: var(--wiki-border-light);
+  border: 1px solid var(--wiki-border);
+  padding: 2px 8px;
+  font-size: 12px;
+  color: var(--wiki-link);
+  border-radius: 2px;
+  text-decoration: none;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.category:hover {
+  background: var(--wiki-link);
+  color: white;
+  text-decoration: none;
+}
+
+.views {
+  font-size: 12px;
+  color: var(--wiki-text-muted);
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  margin-left: auto;
+}
+
+.noResults {
+  padding: 20px 0;
+  color: var(--wiki-text-muted);
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}

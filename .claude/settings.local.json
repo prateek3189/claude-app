@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p /Users/prateek.magarde/Documents/vanilla-expo/claude-app/server/data)",
+      "Bash(mkdir -p /Users/prateek.magarde/Documents/vanilla-expo/claude-app/client/src/components /Users/prateek.magarde/Documents/vanilla-expo/claude-app/client/src/pages)",
+      "Bash(npm install:*)"
+    ]
+  }
+}
