@@ -3,7 +3,9 @@
     "allow": [
       "Bash(mkdir -p /Users/prateek.magarde/Documents/vanilla-expo/claude-app/server/data)",
       "Bash(mkdir -p /Users/prateek.magarde/Documents/vanilla-expo/claude-app/client/src/components /Users/prateek.magarde/Documents/vanilla-expo/claude-app/client/src/pages)",
-      "Bash(npm install:*)"
+      "Bash(npm install:*)",
+      "Bash(npx expo:*)",
+      "Bash(node -e \"const e = require\\(''./node_modules/expo/package.json''\\); console.log\\(''expo:'', e.version\\)\")"
     ]
   }
 }

@@ -4,6 +4,9 @@
   "scripts": {
     "server": "cd server && npm run dev",
     "client": "cd client && npm run dev",
-    "install:all": "cd server && npm install && cd ../client && npm install"
+    "mobile": "cd mobile && npx expo start",
+    "mobile:ios": "cd mobile && npx expo start --ios",
+    "mobile:android": "cd mobile && npx expo start --android",
+    "install:all": "cd server && npm install && cd ../client && npm install && cd ../mobile && npm install"
   }
 }

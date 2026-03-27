@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "MathHelper",
+    "slug": "math-homework-helper",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#6C63FF"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.mathhelper.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "MathHelper uses the camera to photograph your homework problems.",
+        "NSPhotoLibraryUsageDescription": "MathHelper accesses your photos so you can upload homework problems."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#6C63FF"
+      },
+      "package": "com.mathhelper.app",
+      "permissions": ["CAMERA", "READ_EXTERNAL_STORAGE"]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}

@@ -1,2 +1,14 @@
 node_modules
 **/*/node_modules/*
+
+# Environment variables - never commit these
+.env
+.env.local
+.env*.local
+mobile/.env
+mobile/.env.local
+
+# Expo
+mobile/.expo/
+mobile/dist/
+mobile/web-build/
